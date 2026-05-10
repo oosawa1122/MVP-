@@ -1,0 +1,10 @@
+このフォルダには2つの使い方があります。
+
+1. すぐにローカルで見る
+   local-preview フォルダの中にある index.html をダブルクリックしてください。
+
+2. GitHub Pagesで公開する
+   このフォルダの中身をGitHubにアップロードしてください。
+   その後、GitHubの Settings > Pages で Branch: main / Folder: /docs を選んで保存してください。
+
+node_modules は不要なので入れていません。
